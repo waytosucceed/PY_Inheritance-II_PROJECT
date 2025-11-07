@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width: device-width, initial-scale=1.0">
+    <title>PROJECT</title>
+    <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffde57;
+            text-align: center;
+            color: #333;
+            word-wrap: break-word;
+        }
+
+        .header {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            padding: 5px 30px;
+            background-color: white;
+            text-align: left;
+        }
+
+        .logo {
+            width: 5%;
+        }
+
+        img {
+            vertical-align: middle;
+        }
+
+        .header-image {
+            width: 30%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            margin: 1rem 2rem;
+            padding: 1rem;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #007bff;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin: 20px 2rem;
+        }
+
+        .highlight {
+            background: #eee;
+            padding: 10px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .image-container {
+            margin: 20px 0;
+        }
+
+        .image-container img {
+            width: 100%;
+            max-width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer {
+            background: #007bff;
+            color: #fff;
+            padding: 10px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: #0056b3;
+        }
+
+        ol {
+            li {
+                margin-bottom: 0.7rem;
+            }
+        }
+
+        .instruction-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .instruction-img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Modal styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+            justify-content: center;
+            align-items: center;
+            overflow: auto;
+        }
+
+        .modal-content {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 800px;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: #000;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        /* Style for hidden image */
+        .hidden-image {
+            display: none;
+            margin-top: 20px;
+            max-width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+    <!-- <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;margin-top: 0;">
+        <br>👉🏽<a href="https://github.com/WayToSucceed-Coding/Class-27-Project-Template.git" target="_blank" class="">Click To Get Images</a>
+    </p> -->
+    <div class="container">
+
+        <h1>Event Management System</h1>
+        <p style="font-size: 1.5rem;text-align: left;">
+           Create an Event Management System using inheritance for two types of events: Conference and Party.
+        </p>
+       
+
+       
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>
+                <u>Here are the things you need to do:</u>
+
+<br>Step 1: Create the Parent Class Event
+            </b>
+<br>Create a class named Event.
+
+           
+       
+
+        </p>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 2: Define the __init__() Method</b>
+            <br>Inside the Event class, create an __init__() method. This method should take three parameters: event_name, date, and location.
+<br>Inside this method:
+
+
+        </p>
+
+        <ul style="font-size: 1.5rem;text-align: left;">
+         <li>Create attributes event_name, date, and location, and set them to the values passed as parameters.</li>
+         <li>Create an empty list attribute called guest_list to store guest names.</li>
+        </ul>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 3: Create the create_event() Method</b>
+            <br>Inside the Event class, create a method named create_event().
+<br>Inside this method:
+
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+           <li>
+            Print a message showing the event name, location, and date.
+          <br><b>Example:</b>
+          <br>"Event 'Tech Conference 2025' created at Convention Center on 2025-05-20."
+           </li>
+        </ul>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 4: Create the add_guest() Method</b>
+            <br>Inside the Event class, create a method named add_guest() that takes a parameter called guest_name.
+<br>Inside this method:
+
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>Append the guest_name to the guest_list.</li>
+        </ul>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 5: Create the send_invitations() Method</b>
+            <br>Inside the Event class, create a method named send_invitations().
+Inside this method:
+
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>If the guest_list is empty:
+                <ul>
+                    <li>
+                        Print "No guests to invite for the event."
+                    </li>
+                </ul>
+            </li>
+            <li>Else
+                <ul>
+                    <li>
+                        Print a message listing the guests to whom invitations are being sent.
+<br><b>Example:</b>
+<br>"Sending invitations to the following guests for 'Tech Conference 2025':"
+<br>"- David, Elsa"
+
+                    </li>
+                </ul>
+            </li>
+        </ul>
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 6: Create the Child Class Conferencet</b>
+            <br>Create a child class named Conference that inherits from the Event class.
+        </p>
+        
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 7: Define the __init__() Method in Conference</b>
+<br>Inside the Conference class, create an __init__() method. This method should take four parameters: <b>event_name, date, location</b>, and <b>speakers</b>.
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>
+                Inside this method:
+                <ul>
+                    <li>Call the __init__() method from the Event class using super() and pass event_name, date, and location as arguments.</li>
+                    <li>Create an attribute <b>speakers</b> and set it to the value passed as a parameter.</li>
+                </ul>
+            </li>
+        </ul>
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 8: Override the create_event() Method in Conference</b>
+            <br>nside the Conference class, override the create_event() method.
+
+<br>Inside this method:
+
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>Call the create_event() method from the Event class using super().</li>
+            <li>
+                Print a list of speakers for the conference.
+<br><b>Example: </b>
+"Speakers for the conference: Alice, Bob, Charlie"
+
+            </li>
+        </ul>
+       
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 9: Create the Child Class Party</b>
+            <br>Create another child class named Party that inherits from the Event class.
+            
+        </p>
+        
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 10: Define the __init__() Method in Party</b>
+            <br>Inside the Party class, create an __init__() method. This method should take four parameters: event_name, date, location, and theme.
+<br>Inside this method:
+
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+           <li>
+            Call the __init__() method from the Event class using super() and pass event_name, date, and location as arguments.
+           </li>
+           <li>Create an attribute theme and set it to the value passed as a parameter.</li>
+        </ul>
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 11: Override the create_event() Method in Party</b>
+            <br>Inside the Party class, override the create_event() method.
+<br>Inside this method:
+
+            
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+           <li>Call the create_event() method from the Event class using super().</li>
+           <li>Print the theme of the party.
+<br><b>Example: </b>
+"The theme of the party is: Masquerade Ball"
+</li>
+        </ul>
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 12: Create Instances of Conference and Party</b>
+            <br>Outside all classes, create an object of the Conference class named conference_event with the following details
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+           <li>Event Name: "Tech Conference 2025"</li>
+           <li>Date: "2025-05-20"</li>
+           <li>Location: "Convention Center"</li>
+           <li>Speakers: ["Alice", "Bob", "Charlie"]</li>
+        </ul>
+        <p style="font-size: 1.5rem;text-align: left;">
+            Outside all classes, create an object of the Party class named <b>party_event</b> with the following details:
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>Event Name: "New Year's Eve Party"</li>
+            <li>Date: "2025-12-31"</li>
+            <li>Location: "Downtown Club"</li>
+            <li>Theme: "Masquerade Ball"</li>
+        </ul>
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 13: Add Guests to Both Events</b>
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+           <li>For the Conference event, add a guest named "David" by calling:
+            <ul>
+                <li>conference_event.add_guest("David")</li>
+            </ul>
+           </li>
+           <li>For the Party event, add a guest named "Mike" by calling:
+            <ul>
+                <li>party_event.add_guest("Mike")</li>
+            </ul>
+           </li>
+        </ul>
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 14: Call Methods to Create Events and Send Invitations</b>
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+           <li>Call the create_event() method for conference_event.</li>
+           <li>Call the send_invitations() method for conference_event.</li>
+           <li>Call the create_event() method for party_event.</li>
+           <li>Call the send_invitations() method for party_event.</li>
+        </ul>
+
+      
+        
+
+
+
+       
+       
+    
+
+
+
+        <!-- <br><img style="width: 60%;" src="./images/Image_28.png" alt="" class=""> -->
+
+        <div style="display: flex; justify-content: center;margin-bottom: 2%; gap: 10%;">
+            <a href="https://colab.research.google.com/drive/1HD697om3H50QKoZoCS0e369QLI_WsMQM?usp=sharing" target="_blank" class="button" style="font-size: 1.7rem;">👉
+                Lets Start!</a>
+            <!-- <a href="https://github.com/WayToSucceed-Coding/Class-40-Project-Template.git" target="_blank"
+                class="button">👉 CLICK TO GET IMAGES</a> -->
+        </div>
+        <div style="text-align: left;">
+            <button class="button" id="showImageBtn">Sample Output</button>
+        </div>
+
+        <!-- Hidden Images -->
+
+        <img style="width: 60%;" src="1.png" alt="Sample GIF" id="sampleImage1" class="hidden-image">
+
+    </div>
+
+    <script>
+        // Get the image and button elements
+
+        var image1 = document.getElementById("sampleImage1");
+
+        var button = document.getElementById("showImageBtn");
+
+        // When the user clicks the button, toggle the visibility of both images
+        button.onclick = function () {
+            if (image1.style.display === "none" || image1.style.display === "") {
+
+                image1.style.display = "block"; // Show the second image
+            } else {
+
+                image1.style.display = "none"; // Hide the first image
+                // Hide the second image
+            }
+        }
+    </script>
+
+</body>
+
+</html>
